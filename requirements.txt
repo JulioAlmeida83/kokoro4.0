@@ -1,0 +1,4 @@
+gradio==4.44.1
+numpy==1.26.4
+pydub==0.25.1
+kokoro==0.2.2
